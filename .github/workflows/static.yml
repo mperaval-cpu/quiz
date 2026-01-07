@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Question 1</h2>
+<p>What is the capital of India?</p>
+<input type="text" id="answer1">
+<button onclick="checkQ1()">Submit</button>
+<p id="result1"></p>
+
+<h2>Question 2</h2>
+<p>What is the National Bird of India?</p>
+<input type="text" id="answer2">
+<button onclick="checkQ2()">Submit</button>
+<p id="result2"></p>
+
+<h2>Question 3</h2>
+<p>Who is the Prime Minister of India?</p>
+<input type="text" id="answer3">
+<button onclick="checkQ3()">Submit</button>
+<p id="result3"></p>
+
+<script>
+function checkQ1() {
+    let userAnswer = document.getElementById("answer1").value.toLowerCase();
+
+    if (userAnswer === "new delhi") {
+        document.getElementById("result1").innerHTML = "Correct Answer";
+    } else {
+        document.getElementById("result1").innerHTML = "Wrong Answer";
+    }
+}
+
+function checkQ2() {
+    let userAnswer = document.getElementById("answer2").value.toLowerCase();
+
+    if (userAnswer === "peacock") {
+        document.getElementById("result2").innerHTML = "Correct Answer";
+    } else {
+        document.getElementById("result2").innerHTML = "Wrong Answer";
+    }
+}
+
+function checkQ3() {
+    let userAnswer = document.getElementById("answer3").value.toLowerCase();
+
+    if (userAnswer === "modi" || userAnswer === "narendra modi") {
+        document.getElementById("result3").innerHTML = "Correct Answer";
+    } else {
+        document.getElementById("result3").innerHTML = "Wrong Answer";
+    }
+}
+</script>
+
+</body>
+</html>
